@@ -1,0 +1,13 @@
+body{
+	color:blue;
+	background-color:pink;
+}
+h1{
+background-color:purple;
+padding:25px;
+border:solid;
+border-radius:30px;
+color:white;
+text-align:center;
+}
+/*esto es un comentario en css*/
